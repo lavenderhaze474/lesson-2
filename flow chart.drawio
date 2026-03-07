@@ -1,0 +1,70 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15" version="29.6.0">
+  <diagram name="Page-1" id="eeGtdzcRG_H-O2mYldmV">
+    <mxGraphModel dx="738" dy="561" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="d9TWDB5-D_M0eCIOfI57-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="20" width="10" x="480" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="TeAICZ18LMVBlwCouwrX-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="start" vertex="1">
+          <mxGeometry height="80" width="120" x="250" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="TeAICZ18LMVBlwCouwrX-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="num" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="TeAICZ18LMVBlwCouwrX-3" edge="1" parent="1" source="TeAICZ18LMVBlwCouwrX-1" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="TeAICZ18LMVBlwCouwrX-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="400" as="sourcePoint" />
+            <mxPoint x="240" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeAICZ18LMVBlwCouwrX-4" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="num % 2== 0" vertex="1">
+          <mxGeometry height="80" width="100" x="250" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="TeAICZ18LMVBlwCouwrX-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="yes- even" vertex="1">
+          <mxGeometry height="60" width="120" x="440" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="TeAICZ18LMVBlwCouwrX-7" edge="1" parent="1" source="TeAICZ18LMVBlwCouwrX-2" style="endArrow=classic;html=1;rounded=0;exitX=0.433;exitY=0.983;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="TeAICZ18LMVBlwCouwrX-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="330" as="sourcePoint" />
+            <mxPoint x="380" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeAICZ18LMVBlwCouwrX-10" edge="1" parent="1" source="TeAICZ18LMVBlwCouwrX-4" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="TeAICZ18LMVBlwCouwrX-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="360" as="sourcePoint" />
+            <mxPoint x="400" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeAICZ18LMVBlwCouwrX-11" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="no- odd" vertex="1">
+          <mxGeometry height="40" width="110" x="245" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="TeAICZ18LMVBlwCouwrX-12" edge="1" parent="1" source="TeAICZ18LMVBlwCouwrX-4" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="TeAICZ18LMVBlwCouwrX-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="430" as="sourcePoint" />
+            <mxPoint x="240" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeAICZ18LMVBlwCouwrX-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="end" vertex="1">
+          <mxGeometry height="80" width="120" x="250" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="TeAICZ18LMVBlwCouwrX-14" edge="1" parent="1" source="TeAICZ18LMVBlwCouwrX-11" style="endArrow=classic;html=1;rounded=0;entryX=0.417;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="TeAICZ18LMVBlwCouwrX-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="530" as="sourcePoint" />
+            <mxPoint x="290" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeAICZ18LMVBlwCouwrX-15" edge="1" parent="1" source="TeAICZ18LMVBlwCouwrX-6" style="endArrow=classic;html=1;rounded=0;exitX=0.4;exitY=0.983;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="TeAICZ18LMVBlwCouwrX-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="570" />
+            </Array>
+            <mxPoint x="420" y="470" as="sourcePoint" />
+            <mxPoint x="490" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
